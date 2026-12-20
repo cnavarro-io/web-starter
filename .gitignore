@@ -1,0 +1,9 @@
+# cnavarro-io/web-starter
+build/
+.vscode/
+.env.local
+.cache/
+Thumbs.db
+node_modules/
+dist/
+.DS_Store
